@@ -6,6 +6,8 @@ Lock the apps you choose behind Touch ID. A small native app for macOS 14 and la
 
 More at [lilpatter.github.io/applock](https://lilpatter.github.io/applock/).
 
+<p align="center"><img src="screenshots/lock.jpg" width="100%" alt="Calendar's window covered by App Lock: Calendar Is Locked, with the Touch ID sensor glyph, Use Password… and Quit Calendar." /></p>
+
 ## What it does
 
 - **Like Require Face ID on iPhone.** The apps you choose stay covered until you unlock them with Touch ID or your password.
@@ -16,6 +18,10 @@ More at [lilpatter.github.io/applock](https://lilpatter.github.io/applock/).
 - **Locks when you leave.** Right away, after 1, 5, 15 or 60 minutes, or only when the Mac locks. Every app locks when the Mac sleeps or its screen locks.
 - **Hard to switch off.** Turning App Lock off, removing an app, and quitting all ask for Touch ID or your password.
 - **Feels like part of macOS.** A System Settings-style window, a menu bar extra, Open at Login, and English and Danish.
+
+## Screenshots
+
+<p align="center"><img src="screenshots/main.jpg" width="100%" alt="App Lock's window: the App Lock switch above the protected apps, Calendar and Journal, each with its own switch." /></p>
 
 ## Installing
 
