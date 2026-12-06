@@ -13,10 +13,11 @@ More at [lilpatter.github.io/applock](https://lilpatter.github.io/applock/).
 - **Like Require Face ID on iPhone.** The apps you choose stay covered until you unlock them with Touch ID or your password.
 - **Touch ID right on the lock screen.** Touch the sensor and the app opens, with no dialog in the way.
 - **Every window, wherever it goes.** On every display, in full screen, in the Stage Manager strip, and back from being minimized or hidden. New windows are covered from their first frame.
-- **Menus too.** A locked app's menus are hidden until it's unlocked; the Apple menu, Control Center and Spotlight stay available.
-- **Notifications, if you want.** An optional setting covers notifications from locked apps (needs Accessibility access).
+- **Menus too.** A locked app's menus are hidden behind a cover that blends into your wallpaper, until it's unlocked. With Accessibility access, a menu opened anyway is closed at once. The Apple menu, Control Center and Spotlight stay available.
+- **Notifications, if you want.** An optional setting blurs notifications from locked apps (needs Accessibility access).
 - **Locks when you leave.** Right away, after 1, 5, 15 or 60 minutes, or only when the Mac locks. Every app locks when the Mac sleeps or its screen locks.
 - **Hard to switch off.** Turning App Lock off, removing an app, and quitting all ask for Touch ID or your password.
+- **Updates itself.** From this page's releases, checked against GitHub's SHA-256 checksum, once your Mac has been idle for a few minutes. Turn it off in Settings › Updates.
 - **Feels like part of macOS.** A System Settings-style window, a menu bar extra, Open at Login, and English and Danish.
 
 ## Screenshots
@@ -25,12 +26,14 @@ More at [lilpatter.github.io/applock](https://lilpatter.github.io/applock/).
 
 ## Installing
 
-App Lock isn't notarized by Apple yet, so the first time you open it macOS says it can't check it. Choose **Done**, open **System Settings › Privacy & Security**, and click **Open Anyway** next to App Lock. You only do this once.
+App Lock isn't notarized by Apple yet, so the first time you open it macOS says it can't check it. Choose **Done**, open **System Settings › Privacy & Security**, and click **Open Anyway** next to App Lock. You only do this once: from version 1.1, App Lock installs its own updates.
+
+Coming from 1.0? Install 1.1 over it once, and allow Accessibility access again if you use notification covers. Later updates keep it.
 
 To check a download is the real one, compare its SHA-256 hash with the one on the release page:
 
 ```bash
-shasum -a 256 ~/Downloads/AppLock_1.0.0_universal.dmg
+shasum -a 256 ~/Downloads/AppLock_1.1.0_universal.dmg
 ```
 
 ## Good to know
